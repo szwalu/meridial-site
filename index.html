@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meridial — a tuner for the world's radio</title>
+<meta name="description" content="Meridial is an iOS radio player with a vintage tuner dial and real-time VU meters, built by an independent developer in Los Angeles.">
+<style>
+  :root { --bg:#1f1a17; --panel:#0e0c0b; --amber:#ffc75a; --cream:#f3e6c4; --muted:#b9a98a; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--cream); font:17px/1.6 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:56px 24px 72px; }
+  h1 { font-family:Georgia, "Times New Roman", serif; font-size:44px; margin:0 0 4px; color:var(--amber); letter-spacing:.5px; }
+  .tag { color:var(--muted); margin:0 0 36px; }
+  .dial { background:linear-gradient(#f5e6c2,#e0cda3); border-radius:14px; height:88px; position:relative; overflow:hidden; margin:0 0 40px; box-shadow:0 6px 18px rgba(0,0,0,.35); }
+  .dial::before { content:""; position:absolute; inset:0; background:repeating-linear-gradient(90deg, rgba(50,35,20,.55) 0 1px, transparent 1px 20px); mask:linear-gradient(transparent 40%, #000 40% 62%, transparent 62%); }
+  .dial span { position:absolute; top:12px; font:600 13px Georgia, serif; color:#3a2a1a; }
+  .needle { position:absolute; left:50%; top:8px; bottom:8px; width:3px; background:#d4271c; box-shadow:0 0 6px rgba(212,39,28,.6); }
+  h2 { font-family:Georgia, serif; color:var(--amber); font-size:22px; margin:40px 0 8px; }
+  ul { padding-left:20px; } li { margin:6px 0; }
+  .panel { background:var(--panel); border:1px solid #3a332d; border-radius:12px; padding:18px 20px; }
+  a { color:var(--amber); }
+  footer { margin-top:56px; color:var(--muted); font-size:14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Meridial</h1>
+  <p class="tag">A tuner for the world's radio. Coming to iPhone.</p>
+
+  <div class="dial" aria-hidden="true">
+    <span style="left:6%">Tokyo</span><span style="left:27%">London</span><span style="left:56%">Seattle</span><span style="left:80%">Paris</span>
+    <div class="needle"></div>
+  </div>
+
+  <p>Meridial is an iOS radio player for people who miss the feel of a real radio. Turn a vintage tuner dial, feel a soft click as you land on a station, and watch analog VU meters move with the music. Stations are grouped by city and time of day, so you can drift from late-night jazz in Tokyo to a rainy evening in London.</p>
+
+  <h2>How stations are played</h2>
+  <ul>
+    <li>Audio streams directly from each station's own servers to the listener. Meridial never hosts, records, re-streams, or modifies broadcasts.</li>
+    <li>Every station page shows the station's name, logo, and a link to its website.</li>
+    <li>Stations are added only with the broadcaster's permission, and any station can ask to be updated or removed at any time. We act on requests within 48 hours.</li>
+  </ul>
+
+  <h2>For broadcasters</h2>
+  <div class="panel">
+    <p style="margin-top:0">Want your station in Meridial, or need a change to your listing? Email <a href="mailto:yjhy88@gmail.com?subject=Meridial%20station%20listing">yjhy88@gmail.com</a>. Tell us your preferred stream URL, logo, and anything you'd like listeners to know.</p>
+    <p style="margin-bottom:0">Copyright or takedown notices can be sent to the same address with the subject “DMCA Notice”.</p>
+  </div>
+
+  <h2>About</h2>
+  <p>Meridial is built by Kunming Li, an independent developer in Los Angeles, California.</p>
+
+  <footer>© 2026 Kunming Li · Meridial is not affiliated with any station listed in the app.</footer>
+</main>
+</body>
+</html>
